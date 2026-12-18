@@ -1,0 +1,8 @@
+name: GodMacePlugin
+version: 1.0.0
+main: com.primer.GodMacePlugin
+api-version: '1.21'
+commands:
+  godmace:
+    description: Daje God Mace
+    permission: godmace.give
