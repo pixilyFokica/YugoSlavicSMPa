@@ -1,8 +1,8 @@
-name: GodMacePlugin
+name: YugoSlavicSMP
 version: 1.0.0
 main: com.primer.GodMacePlugin
 api-version: '1.21'
 commands:
   godmace:
-    description: Daje God Mace
+    description: Daje God Mace hee hee
     permission: godmace.give
